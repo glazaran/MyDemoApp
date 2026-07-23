@@ -1,0 +1,17 @@
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\bin\Debug\DemoApp.exe.config
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\bin\Debug\DemoApp.exe
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\bin\Debug\DemoApp.pdb
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\bin\Debug\EntityFramework.dll
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\bin\Debug\EntityFramework.xml
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.csproj.AssemblyReference.cache
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.Properties.Resources.resources
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.csproj.GenerateResource.cache
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.csproj.CoreCompileInputs.cache
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.csproj.Up2Date
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.exe
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.pdb
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.Forms.ActivityTypeGridForm.resources
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.Forms.CustomerTypeGridForm.resources
+C:\Users\giann\source\repos\DemoApp-version2\DemoApp\obj\Debug\DemoApp.Forms.MainForm.resources
